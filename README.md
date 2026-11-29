@@ -1,4 +1,4 @@
-#Autenticazione Privacy-Preserving con Plonky3
+# Autenticazione Privacy-Preserving con Plonky3
 
 Repository di sviluppo e prototipazione per l'attività di tirocinio sull'autenticazione tramite Zero-Knowledge Proofs in Plonky3.
 
